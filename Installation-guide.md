@@ -1,5 +1,3 @@
-# PRE-REQUISITES
-
 This documentation was written based on the Ubuntu 16.04 LTS environment.
 Installation instructions may differ from OS in OS.
 
