@@ -209,6 +209,11 @@ $ GRADLE_HOME=/opt/gradle/gradle-4.6/
 $ PATH=$PATH:$GRADLE_HOME/bin
 $ export GRADLE_HOME
 $ export PATH
+```
+
+## check Gradle
+
+```
 $ gradle -v
 ```
 
